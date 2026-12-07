@@ -1,7 +1,12 @@
-local Elements = {}
+local Flipper = {
+	SingleMotor = require(script.SingleMotor),
+	GroupMotor = require(script.GroupMotor),
 
-for _, Theme in next, script:GetChildren() do
-	table.insert(Elements, require(Theme))
-end
+	Instant = require(script.Instant),
+	Linear = require(script.Linear),
+	Spring = require(script.Spring),
 
-return Elements
+	isMotor = require(script.isMotor),
+}
+
+return Flipper
