@@ -1,5 +1,5 @@
 -- simple script hub example 
-local Fluent = loadstring(game:HttpGet("https://github.com/StyearX/Fluent-Modded/releases/download/1.6.0/main.lua"))()
+local Fluent = loadstring(game:HttpGet("https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/releases/download/1.6.0/main.lua"))()
 
 Workspace = game:GetService("Workspace")
 RunService = game:GetService("RunService")
