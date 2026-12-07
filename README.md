@@ -27,7 +27,7 @@
 <img src="Assets/Theme 2.png" alt="fluent">
 <img src="Assets/Theme1.png" alt="fluent">
 
-
+## THIS IS A SNAPSHOT FROM 31/8/2026 (DD/MM/YYYY)
 # FluentModded
 
 A modified version of the [Fluent](https://github.com/dawid-scripts/Fluent) UI library for Roblox, extended with extra themes,multi-pack icon support, and quality-of-life improvements.
@@ -41,7 +41,7 @@ MIT — [LICENSE](https://github.com/StyearX/Fluent-modded/blob/main/LICENSE)
 ---
 
 ## Credits
-- [StyearX] - Main developer in this project
+- StyearX - Main developer in this project
 - [Vraigos/Fluent-Modded](https://github.com/Vraigos/Fluent-Moded) - original modded Version 
 - [dawid-scripts/Fluent](https://github.com/dawid-scripts/Fluent) — original library
 - [richie0866/remote-spy](https://github.com/richie0866/remote-spy) — UI assets and code
