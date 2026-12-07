@@ -3,7 +3,7 @@
     <img alt="Contributors" src="https://img.shields.io/github/contributors/gdandsm64fan123/Fluent-modded-MIRROR" />
   </a>
   <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/issues">
-    <img alt="Issues" src="https://img.shields.io/github/issues/gdandsm64fan133/Fluent-modded-MIRROR?color=0088ff" />
+    <img alt="Issues" src="https://img.shields.io/github/issues/gdandsm64fan123/Fluent-modded-MIRROR?color=0088ff" />
   </a>
   <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/pulls">
     <img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/gdandsm64fan123/Fluent-modded-MIRROR?color=0088ff" />
