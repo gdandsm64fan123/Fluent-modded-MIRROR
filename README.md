@@ -1,24 +1,24 @@
 <p align="left">
-  <a href="https://github.com/StyearX/Fluent-modded/graphs/contributors">
-    <img alt="Contributors" src="https://img.shields.io/github/contributors/StyearX/Fluent-modded" />
+  <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/graphs/contributors">
+    <img alt="Contributors" src="https://img.shields.io/github/contributors/gdandsm64fan123/Fluent-modded-MIRROR" />
   </a>
-  <a href="https://github.com/StyearX/Fluent-modded/issues">
-    <img alt="Issues" src="https://img.shields.io/github/issues/StyearX/Fluent-modded?color=0088ff" />
+  <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/issues">
+    <img alt="Issues" src="https://img.shields.io/github/issues/gdandsm64fan133/Fluent-modded-MIRROR?color=0088ff" />
   </a>
-  <a href="https://github.com/StyearX/Fluent-modded/pulls">
-    <img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/StyearX/Fluent-modded?color=0088ff" />
+  <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/pulls">
+    <img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/gdandsm64fan123/Fluent-modded-MIRROR?color=0088ff" />
   </a>
-  <a href="https://github.com/StyearX/Fluent-modded/stargazers">
-    <img alt="Stars" src="https://img.shields.io/github/stars/StyearX/Fluent-modded?style=flat" />
+  <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/stargazers">
+    <img alt="Stars" src="https://img.shields.io/github/stars/gdandsm64fan123/Fluent-modded-MIRROR?style=flat" />
   </a>
-  <a href="https://github.com/StyearX/Fluent-modded/network/members">
-    <img alt="Forks" src="https://img.shields.io/github/forks/StyearX/Fluent-modded?style=flat" />
+  <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR/network/members">
+    <img alt="Forks" src="https://img.shields.io/github/forks/gdandsm64fan123/Fluent-modded-MIRROR?style=flat" />
   </a>
-  <a href="https://github.com/StyearX/Fluent-modded">
-    <img alt="Last Commit" src="https://img.shields.io/github/last-commit/StyearX/Fluent-modded" />
+  <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR">
+    <img alt="Last Commit" src="https://img.shields.io/github/last-commit/gdandsm64fan123/Fluent-modded-MIRROR" />
   </a>
-  <a href="https://github.com/StyearX/Fluent-modded">
-    <img alt="Repo Size" src="https://img.shields.io/github/repo-size/StyearX/Fluent-modded" />
+  <a href="https://github.com/gdandsm64fan123/Fluent-modded-MIRROR">
+    <img alt="Repo Size" src="https://img.shields.io/github/repo-size/gdandsm64fan123/Fluent-modded-MIRROR" />
   </a>
 </p>
 
